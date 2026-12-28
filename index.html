@@ -14,27 +14,35 @@
     </header>
     <div class="container-form">
         <form>
-            <input class="uf-estado" type="text" placeholder="UF" required>
-            <input class="cidade" type="text" placeholder="Cidade" required>
-            <input class="logradouro" type="text" placeholder="Logradouro" required>
-            <button type="submit">Buscar</button>
+            <div class="inputs">
+                <select class="uf-dos-estados">
+                </select>
+                <input class="cidade" type="text" placeholder="Cidade" required>
+                <input class="logradouro" type="text" placeholder="Logradouro" required>
+            </div>
+            <div class="bnts">
+                <button type="submit">Buscar</button>
+                <button type="reset">Limpar</button>
+            </div>
         </form>
     </div>
+    <div class="container-fildset">
+        <fieldset>
+            <h2>Buscar endereço pelo cep</h2>
+            <p>
+                <input class="cep" type="text" placeholder="Digite o cep" maxlength="8">
+            </p>
+            <div class="area-resultado-endereco">
+            </div>
+        </fieldset>
+    </div>
 
-    <fieldset>
-        <h2>Buscar endereço pelo cep</h2>
-        <p>
-            <input class="cep" type="text" placeholder="ex: 1230-000" maxlength="8">
-        </p>
-        <div class="area-resultado-endereco">
-        </div>
-    </fieldset>
+    <div class="container-resultado">
+        <h2 class="status-busca"></h2>
+        <div class="area-resultado"></div>
+    </div>
 
-    <h2 class="status-busca"></h2>
-
-    <div class="area-resultado"></div>
-
-
+    <script src="assets/js/script3.js"></script>
     <script src="assets/js/script.js"></script>
     <script src="assets/js/script2.js"></script>
 </body>

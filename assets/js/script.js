@@ -1,7 +1,7 @@
 const form = document.querySelector('form');
 const areaResultado = document.querySelector('.area-resultado');
 const statusBusca = document.querySelector('.status-busca')
-const inputUf = document.querySelector('.uf-estado');
+const selectUFs = document.querySelector('.uf-dos-estados');
 const inputCidade = document.querySelector('.cidade');
 const inputLogradouro = document.querySelector('.logradouro');
 
@@ -10,12 +10,17 @@ function criarElemento(tag) {
     return document.createElement(tag);
 }
 
+form.addEventListener('reset', () => {
+    areaResultado.innerHTML = '';
+    statusBusca.innerHTML = '';
+})
+
 form.addEventListener('submit', async (e) => {
     e.preventDefault();
 
     areaResultado.innerHTML = '';
 
-    const uf = inputUf.value;
+    const uf = selectUFs.value;
     const cidade = inputCidade.value;
     const logradouro = inputLogradouro.value;
 
